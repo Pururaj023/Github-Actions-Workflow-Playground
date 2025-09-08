@@ -1,0 +1,13 @@
+name: Matrix demo
+
+on: [push]
+
+jobs:
+  runOnMultipleOS:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Check OS
+        run: echo "Running on ${{ matrix.os }}"
