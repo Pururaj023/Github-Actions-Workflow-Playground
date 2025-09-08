@@ -13,4 +13,4 @@ jobs:
       - name: Deploy Step
         run: |
           echo "🚀 Deploying Python App..."
-          python app.py
+          python PyhtonTest/app.py
