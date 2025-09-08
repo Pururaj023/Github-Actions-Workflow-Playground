@@ -1,0 +1,16 @@
+name: Deploy Python App
+
+on:
+  workflow_dispatch:   # Manual trigger only
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Deploy Step
+        run: |
+          echo "🚀 Deploying Python App..."
+          python app.py
